@@ -1,16 +1,47 @@
-## Hi there 👋
+\<h1 align="center">Hi 👋, I'm Sneha Peries\</h1>
 
-<!--
-**snehaperies/snehaperies** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+\<h3 align="center">Computer Science Undergraduate | Aspiring Software Developer\</h3>
 
-Here are some ideas to get you started:
+\<p align="center">   Passionate about software development, web technologies, and building practical solutions. \</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👩‍💻 About Me
+
+- 🎓 4th Year Computer Science Undergraduate
+- 💻 Interested in Software Development and Web Development
+- 🌱 Currently improving my programming and development skills
+- 🚀 Building projects and exploring new technologies
+- 📍 Sri Lanka
+
+### 🛠️ Languages and Tools
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,html,css,js,php,mysql,git,github,vscode](https://skillicons.dev/icons?i=python,java,html,css,js,php,mysql,git,github,vscode)" />
+\</p>
+
+### 🚀 My Projects
+
+**1. Student Task Management System**
+
+A web application designed to help students organize and manage academic tasks.
+
+Technologies: HTML, CSS, JavaScript, PHP, MySQL.
+
+**2. Hostel Management System**
+
+A software project designed to simplify hostel management activities.
+
+**3. SEU Issues Tracker**
+
+A web-based project for tracking and managing university-related issues.
+
+### 📫 Connect With Me
+
+- GitHub: [@snehaperies](https://github.com/snehaperies)
+
+---
+
+\<p align="center">
+&#x20; ⭐ Always learning, building, and improving!
+\</p>
