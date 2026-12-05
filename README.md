@@ -27,16 +27,25 @@ Passionate about software development, web technologies, and building practical 
 
 ## 🚀 Featured Projects
 
-### 1. Student Task Management System
-A web application designed to help students organize and manage academic tasks.
+### 📚 1. Student Task Management System
+
+A web application designed to help students organize and manage their academic tasks.
 
 **Technologies:** HTML, CSS, JavaScript, PHP, MySQL.
 
-### 2. Hostel Management System
-A software project designed to simplify hostel management activities.
+🔗 [View Project](https://github.com/snehaperies/Student-Task-Management-System)
 
-### 3. SEU Issues Tracker
+### 🏠 2. Hostel Management System
+
+A software application designed to simplify hostel management activities.
+
+🔗 [View Project](https://github.com/snehaperies/Hostel-Management-System)
+
+### 🐛 3. SEU Issues Tracker
+
 A web-based project for tracking and managing university-related issues.
+
+🔗 [View Project](https://github.com/snehaperies/Seu-issues-tracker-project)
 
 ## 📫 Connect With Me
 
