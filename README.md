@@ -45,3 +45,19 @@ A web-based project for tracking and managing university-related issues.
 ---
 
 ⭐ Always learning, building, and improving!
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=snehaperies&show_icons=true&theme=tokyonight)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=snehaperies&layout=compact&theme=tokyonight)
+
+## 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=snehaperies&theme=tokyonight)
+
+---
