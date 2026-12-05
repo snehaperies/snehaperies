@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Sneha Peries
+# 👋 Hi, I'm  Anne Sneha
 
 ### 💻 Computer Science Undergraduate | Aspiring Software Developer
 
